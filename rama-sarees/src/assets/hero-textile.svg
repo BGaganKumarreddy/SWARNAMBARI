@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" fill="none">
+  <defs>
+    <!-- Soft architectural ground wash -->
+    <linearGradient id="ground-wash" x1="0" y1="0" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F0" />
+      <stop offset="55%" stop-color="#EFEAE0" />
+      <stop offset="100%" stop-color="#EAE5DC" />
+    </linearGradient>
+
+    <!-- Sculpted Soft Sand backdrop drape -->
+    <linearGradient id="sand-drape" x1="80" y1="120" x2="540" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3EFE7" />
+      <stop offset="50%" stop-color="#EAE5DC" />
+      <stop offset="100%" stop-color="#DDD5C6" />
+    </linearGradient>
+
+    <!-- Primary Muted Wine silk fold -->
+    <linearGradient id="wine-silk-main" x1="460" y1="90" x2="170" y2="710" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#874D54" />
+      <stop offset="38%" stop-color="#713C43" />
+      <stop offset="78%" stop-color="#5B2D33" />
+      <stop offset="100%" stop-color="#4A2429" />
+    </linearGradient>
+
+    <!-- Secondary Muted Wine turn / highlight fold -->
+    <linearGradient id="wine-silk-fold" x1="180" y1="300" x2="430" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#91575F" />
+      <stop offset="50%" stop-color="#713C43" />
+      <stop offset="100%" stop-color="#54292E" />
+    </linearGradient>
+
+    <!-- Translucent Warm Ivory veil fold -->
+    <linearGradient id="ivory-veil" x1="390" y1="190" x2="210" y2="690" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F0" stop-opacity="0.94" />
+      <stop offset="60%" stop-color="#EAE5DC" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#DFD7C8" stop-opacity="0.72" />
+    </linearGradient>
+
+    <!-- Antique Brass sheen -->
+    <linearGradient id="brass-zari" x1="100" y1="80" x2="520" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C9B28F" />
+      <stop offset="50%" stop-color="#B69B76" />
+      <stop offset="100%" stop-color="#9A7E5B" />
+    </linearGradient>
+
+    <!-- Subtle fine handloom warp/weft texture -->
+    <pattern id="silk-weave" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H12 M0 9 H12" stroke="#292724" stroke-opacity="0.03" stroke-width="0.6" />
+      <path d="M4 0 V12 M10 0 V12" stroke="#292724" stroke-opacity="0.022" stroke-width="0.6" />
+    </pattern>
+
+    <!-- Subtle woven diamond selvedge band -->
+    <pattern id="zari-border-motif" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M8 2 L14 8 L8 14 L2 8 Z" stroke="#B69B76" stroke-opacity="0.28" stroke-width="0.75" fill="none" />
+      <circle cx="8" cy="8" r="1" fill="#B69B76" fill-opacity="0.32" />
+    </pattern>
+
+    <clipPath id="canvas-clip">
+      <rect width="600" height="800" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvas-clip)">
+    <!-- Base editorial canvas -->
+    <rect width="600" height="800" fill="url(#ground-wash)" />
+
+    <!-- Soft architectural arch & sand volume -->
+    <path
+      d="M0 245 C120 185 245 140 385 170 C505 196 565 110 600 65 L600 800 L0 800 Z"
+      fill="url(#sand-drape)"
+    />
+
+    <!-- Subtle warm sand asymmetric backdrop panel -->
+    <path
+      d="M72 800 C65 590 120 420 260 280 C375 165 495 145 600 165 L600 800 Z"
+      fill="#E4DDD0"
+      opacity="0.68"
+    />
+
+    <!-- Fine handloom texture overlay across the composition -->
+    <rect width="600" height="800" fill="url(#silk-weave)" />
+
+    <!-- Soft inner textile inset rule -->
+    <rect
+      x="28"
+      y="28"
+      width="544"
+      height="744"
+      stroke="#292724"
+      stroke-opacity="0.08"
+      stroke-width="1"
+    />
+
+    <!-- Background curved Brass weft guides -->
+    <path
+      d="M42 150 C175 112 285 152 385 255 C470 342 522 470 558 635"
+      stroke="#B69B76"
+      stroke-opacity="0.32"
+      stroke-width="1"
+    />
+    <path
+      d="M28 172 C164 134 274 176 372 280 C454 368 504 494 540 656"
+      stroke="#B69B76"
+      stroke-opacity="0.2"
+      stroke-width="0.9"
+      stroke-dasharray="3 5"
+    />
+
+    <!-- Primary Muted Wine silk drape cascade -->
+    <path
+      d="M475 -20
+         C375 105 268 188 188 308
+         C116 416 128 538 228 652
+         C296 730 335 775 358 820
+         L620 820
+         L620 -20 Z"
+      fill="url(#wine-silk-main)"
+    />
+
+    <!-- Deep tonal pleat & turn within the Wine drape -->
+    <path
+      d="M525 145
+         C420 218 305 292 246 392
+         C192 484 228 582 324 676
+         C382 732 420 778 446 820
+         L615 820
+         L615 210 Z"
+      fill="url(#wine-silk-fold)"
+      opacity="0.88"
+    />
+
+    <!-- Flowing Soft Ivory & Sand overlapping veil fold -->
+    <path
+      d="M-20 495
+         C115 470 215 390 296 290
+         C374 194 468 156 620 185
+         L620 415
+         C488 386 384 422 292 508
+         C200 594 115 654 -20 676 Z"
+      fill="url(#ivory-veil)"
+    />
+
+    <!-- Subtle woven motif band resting cleanly beneath the veil -->
+    <path
+      d="M360 515 C428 456 510 434 572 442 L572 528 C498 518 424 542 355 604 Z"
+      fill="url(#zari-border-motif)"
+      opacity="0.85"
+    />
+
+    <!-- Crisp Foreground Soft Sand & Wine balance fold at bottom left -->
+    <path
+      d="M-20 692
+         C108 666 205 608 286 522
+         C345 459 426 426 520 436
+         C440 486 378 564 338 666
+         C312 732 296 774 282 820
+         L-20 820 Z"
+      fill="#EAE5DC"
+      opacity="0.92"
+    />
+
+    <!-- Fine texture re-pass over layered shapes for cohesive matte silk feel -->
+    <rect width="600" height="800" fill="url(#silk-weave)" opacity="0.7" />
+
+    <!-- Delicate Zari Brass signature threads tracing the central drape -->
+    <path
+      d="M448 48
+         C368 148 282 224 214 332
+         C152 430 162 526 244 624
+         C298 688 334 736 356 778"
+      stroke="url(#brass-zari)"
+      stroke-width="1.6"
+      stroke-linecap="round"
+    />
+    <path
+      d="M460 58
+         C382 158 296 234 228 340
+         C168 435 178 528 258 622
+         C310 684 345 730 368 772"
+      stroke="#B69B76"
+      stroke-opacity="0.55"
+      stroke-width="0.9"
+      stroke-linecap="round"
+    />
+
+    <!-- Flowing ivory-silk contour highlight along upper veil -->
+    <path
+      d="M46 508
+         C164 476 254 398 326 306
+         C396 216 482 182 572 204"
+      stroke="#713C43"
+      stroke-opacity="0.34"
+      stroke-width="1"
+      stroke-linecap="round"
+    />
+    <path
+      d="M58 524
+         C176 490 264 412 336 320
+         C404 232 486 198 572 218"
+      stroke="#B69B76"
+      stroke-opacity="0.6"
+      stroke-width="1.15"
+      stroke-linecap="round"
+    />
+
+    <!-- Minimal geometric selvedge accent markers -->
+    <g stroke="#B69B76" stroke-width="1" opacity="0.85">
+      <line x1="72" y1="92" x2="128" y2="92" />
+      <line x1="72" y1="97" x2="108" y2="97" stroke-opacity="0.55" />
+      <path d="M514 698 L522 706 L514 714 L506 706 Z" fill="#B69B76" fill-opacity="0.22" />
+      <path d="M494 706 H502 M526 706 H534" />
+    </g>
+
+    <!-- Quiet lower-left Wine stitch anchor -->
+    <path
+      d="M72 726 H156"
+      stroke="#713C43"
+      stroke-opacity="0.45"
+      stroke-width="1"
+    />
+    <circle cx="164" cy="726" r="2" fill="#713C43" fill-opacity="0.55" />
+  </g>
+</svg>

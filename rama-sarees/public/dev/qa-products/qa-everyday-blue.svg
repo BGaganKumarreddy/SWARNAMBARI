@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <defs>
+    <linearGradient id="blue-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D4561" />
+      <stop offset="55%" stop-color="#23374F" />
+      <stop offset="100%" stop-color="#19283B" />
+    </linearGradient>
+    <pattern id="woven-texture" width="16" height="16" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="4" x2="16" y2="4" stroke="#F7F5F0" stroke-width="0.5" stroke-opacity="0.1" />
+      <line x1="0" y1="12" x2="16" y2="12" stroke="#101B29" stroke-width="0.6" stroke-opacity="0.22" />
+      <line x1="4" y1="0" x2="4" y2="16" stroke="#F7F5F0" stroke-width="0.5" stroke-opacity="0.08" />
+      <line x1="12" y1="0" x2="12" y2="16" stroke="#101B29" stroke-width="0.6" stroke-opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <rect width="300" height="400" fill="url(#blue-bg)" />
+  <rect width="300" height="400" fill="url(#woven-texture)" />
+
+  <!-- Clean geometric handloom pleat folds -->
+  <path d="M0 0 L85 0 L130 400 L35 400 Z" fill="#FFFFFF" fill-opacity="0.04" />
+  <path d="M125 0 L185 0 L225 400 L165 400 Z" fill="#0E1722" fill-opacity="0.12" />
+
+  <!-- Subtle horizontal woven stripe bands -->
+  <line x1="0" y1="120" x2="246" y2="120" stroke="#EAE5DC" stroke-width="0.75" stroke-opacity="0.28" />
+  <line x1="0" y1="126" x2="246" y2="126" stroke="#B69B76" stroke-width="0.75" stroke-opacity="0.35" />
+  <line x1="0" y1="240" x2="246" y2="240" stroke="#EAE5DC" stroke-width="0.75" stroke-opacity="0.28" />
+  <line x1="0" y1="246" x2="246" y2="246" stroke="#B69B76" stroke-width="0.75" stroke-opacity="0.35" />
+
+  <!-- Minimalist ivory & brass border -->
+  <rect x="246" y="0" width="54" height="400" fill="#1D2E42" />
+  <line x1="246" y1="0" x2="246" y2="400" stroke="#EAE5DC" stroke-width="2" stroke-opacity="0.85" />
+  <line x1="254" y1="0" x2="254" y2="400" stroke="#B69B76" stroke-width="1.5" />
+  <line x1="262" y1="0" x2="262" y2="400" stroke="#EAE5DC" stroke-width="1" stroke-opacity="0.6" />
+  <line x1="290" y1="0" x2="290" y2="400" stroke="#EAE5DC" stroke-width="2" stroke-opacity="0.85" />
+
+  <!-- Bottom woven border -->
+  <rect x="0" y="354" width="246" height="30" fill="#1D2E42" fill-opacity="0.88" />
+  <line x1="0" y1="354" x2="246" y2="354" stroke="#EAE5DC" stroke-width="1.5" stroke-opacity="0.85" />
+  <line x1="0" y1="362" x2="246" y2="362" stroke="#B69B76" stroke-width="1.5" />
+  <line x1="0" y1="376" x2="246" y2="376" stroke="#EAE5DC" stroke-width="1" stroke-opacity="0.6" />
+</svg>

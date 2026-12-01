@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480" fill="none">
+  <defs>
+    <linearGradient id="everyday-bg" x1="0" y1="0" x2="360" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAE5DC" />
+      <stop offset="100%" stop-color="#E2DACD" />
+    </linearGradient>
+    <linearGradient id="everyday-wave-ivory" x1="40" y1="40" x2="320" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F0" />
+      <stop offset="100%" stop-color="#EFEAE1" />
+    </linearGradient>
+    <pattern id="everyday-linen" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 4 H8" stroke="#292724" stroke-opacity="0.025" stroke-width="0.6" />
+      <path d="M4 0 V8" stroke="#292724" stroke-opacity="0.025" stroke-width="0.6" />
+    </pattern>
+    <clipPath id="everyday-clip">
+      <rect width="360" height="480" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#everyday-clip)">
+    <rect width="360" height="480" fill="url(#everyday-bg)" />
+
+    <!-- Calm rhythmic organic folds -->
+    <path
+      d="M-10 112 C95 86 185 135 256 218 C306 278 338 308 370 320 L370 -10 L-10 -10 Z"
+      fill="url(#everyday-wave-ivory)"
+    />
+    <path
+      d="M-10 278 C88 240 182 280 264 342 C310 376 340 392 370 398 L370 490 L-10 490 Z"
+      fill="#F7F5F0"
+      opacity="0.86"
+    />
+
+    <!-- Minimal asymmetric Wine & Brass thread accents -->
+    <path
+      d="M-10 198 C98 164 190 212 268 292 C312 338 342 358 370 366"
+      stroke="#713C43"
+      stroke-opacity="0.58"
+      stroke-width="1.35"
+      stroke-linecap="round"
+    />
+    <path
+      d="M-10 212 C96 178 188 226 266 306 C310 352 340 372 370 380"
+      stroke="#B69B76"
+      stroke-width="1.15"
+      stroke-linecap="round"
+    />
+
+    <!-- Understated pleated curve in lower left -->
+    <path
+      d="M-10 385 C74 372 138 395 196 485 L-10 485 Z"
+      fill="#713C43"
+      fill-opacity="0.14"
+    />
+
+    <rect width="360" height="480" fill="url(#everyday-linen)" />
+
+    <!-- Quiet selvedge marker bar -->
+    <g stroke="#B69B76" stroke-width="1">
+      <line x1="252" y1="68" x2="306" y2="68" />
+      <line x1="268" y1="74" x2="306" y2="74" stroke-opacity="0.55" />
+    </g>
+
+    <rect x="18" y="18" width="324" height="444" stroke="#292724" stroke-opacity="0.08" stroke-width="1" />
+  </g>
+</svg>

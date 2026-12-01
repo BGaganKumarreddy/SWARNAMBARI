@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <defs>
+    <linearGradient id="emerald-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#225B47" />
+      <stop offset="50%" stop-color="#194536" />
+      <stop offset="100%" stop-color="#103025" />
+    </linearGradient>
+    <linearGradient id="emerald-fold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E745B" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#0D261D" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#2E745B" stop-opacity="0.2" />
+    </linearGradient>
+    <pattern id="temple-motif" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M14 4 L24 14 L14 24 L4 14 Z" fill="none" stroke="#D8BE90" stroke-width="1.1" stroke-opacity="0.8" />
+      <path d="M14 8 L20 14 L14 20 L8 14 Z" fill="#C9AE7E" fill-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <rect width="300" height="400" fill="url(#emerald-bg)" />
+
+  <!-- Draped silk folds -->
+  <path d="M15 0 C80 130, 55 255, 110 400 L165 400 C115 260, 135 125, 80 0 Z" fill="url(#emerald-fold)" />
+  <path d="M135 0 C190 130, 165 265, 210 400 L240 400 C198 265, 218 125, 175 0 Z" fill="url(#emerald-fold)" />
+
+  <!-- Subtle gold butti motifs across the emerald body -->
+  <g fill="#D8BE90" fill-opacity="0.72">
+    <path d="M58 84 L64 92 L58 100 L52 92 Z" />
+    <path d="M146 66 L152 74 L146 82 L140 74 Z" />
+    <path d="M98 168 L104 176 L98 184 L92 176 Z" />
+    <path d="M178 148 L184 156 L178 164 L172 156 Z" />
+    <path d="M68 258 L74 266 L68 274 L62 266 Z" />
+    <path d="M154 246 L160 254 L154 262 L148 254 Z" />
+  </g>
+
+  <!-- Rich festive gold zari temple border -->
+  <rect x="232" y="0" width="68" height="400" fill="#133529" />
+  <path d="M232 0 L224 10 L232 20 L224 30 L232 40 L224 50 L232 60 L224 70 L232 80 L224 90 L232 100 L224 110 L232 120 L224 130 L232 140 L224 150 L232 160 L224 170 L232 180 L224 190 L232 200 L224 210 L232 220 L224 230 L232 240 L224 250 L232 260 L224 270 L232 280 L224 290 L232 300 L224 310 L232 320 L224 330 L232 340 L224 350 L232 360 L224 370 L232 380 L224 390 L232 400 Z" fill="#C9AE7E" fill-opacity="0.85" />
+  <rect x="235" y="0" width="3" height="400" fill="#D8BE90" />
+  <rect x="244" y="0" width="44" height="400" fill="url(#temple-motif)" />
+  <rect x="292" y="0" width="4" height="400" fill="#D8BE90" />
+
+  <!-- Bottom ornate band -->
+  <rect x="0" y="344" width="232" height="40" fill="#133529" fill-opacity="0.92" />
+  <line x1="0" y1="344" x2="232" y2="344" stroke="#D8BE90" stroke-width="2" />
+  <rect x="0" y="350" width="232" height="28" fill="url(#temple-motif)" />
+  <line x1="0" y1="384" x2="232" y2="384" stroke="#D8BE90" stroke-width="2" />
+</svg>

@@ -1,0 +1,204 @@
+/* ==========================================================================
+   Story Section — Asymmetric Editorial Spread
+   ========================================================================== */
+
+.story {
+  background-color: var(--color-sand);
+  padding-block: var(--space-2xl);
+  scroll-margin-top: 4.5rem;
+}
+
+.story__inner {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5.5rem);
+}
+
+/* Layered Portrait Composition
+   -------------------------------------------------------------------------- */
+.story__image-col {
+  position: relative;
+  padding: 0 0.85rem 0.85rem 0;
+}
+
+.story__image-col::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: calc(100% - 1.5rem);
+  height: calc(100% - 1.5rem);
+  border-right: 1px solid var(--color-hairline-brass);
+  border-bottom: 1px solid var(--color-hairline-brass);
+  pointer-events: none;
+}
+
+.story__artwork-canvas {
+  position: relative;
+  z-index: 1;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  background-color: var(--color-bg);
+  overflow: hidden;
+}
+
+.story__illustration {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Editorial Copy Column
+   -------------------------------------------------------------------------- */
+.story__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 34rem;
+}
+
+.story__eyebrow {
+  margin-bottom: var(--space-sm);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-wine);
+}
+
+.story__heading {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: var(--color-ink);
+  margin-bottom: var(--space-md);
+}
+
+.story__heading-accent {
+  font-style: italic;
+  color: var(--color-wine);
+}
+
+.story__text {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-sm);
+}
+
+.story__text:last-of-type {
+  margin-bottom: var(--space-lg);
+}
+
+.story__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding-block: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-cta);
+  text-transform: uppercase;
+  color: var(--color-ink);
+  transition: color var(--duration-medium) var(--ease-editorial);
+}
+
+.story__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.45rem;
+  height: 1px;
+  background-color: var(--color-brass);
+  transform: scaleX(0.35);
+  transform-origin: left center;
+  transition: transform var(--duration-medium) var(--ease-editorial),
+    background-color var(--duration-medium) var(--ease-editorial);
+}
+
+.story__link-arrow {
+  transition: transform var(--duration-medium) var(--ease-editorial);
+}
+
+.story__link:hover {
+  color: var(--color-wine);
+}
+
+.story__link:hover::after {
+  transform: scaleX(1);
+  background-color: var(--color-wine);
+}
+
+.story__link:hover .story__link-arrow {
+  transform: translateX(3px);
+}
+
+/* Scroll Reveal
+   -------------------------------------------------------------------------- */
+.js .story .story__image-col,
+.js .story .story__content {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--duration-reveal) var(--ease-editorial),
+    transform var(--duration-reveal) var(--ease-editorial);
+}
+
+.js .story .story__content {
+  transition-delay: 120ms;
+}
+
+.js .story.is-revealed .story__image-col,
+.js .story.is-revealed .story__content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Tablet & Mobile
+   -------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .story__inner {
+    grid-template-columns: 1fr 1.15fr;
+    gap: var(--space-lg);
+  }
+}
+
+@media (max-width: 768px) {
+  .story {
+    padding-block: var(--space-xl);
+  }
+
+  .story__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .story__image-col {
+    max-width: 24rem;
+    width: 100%;
+  }
+
+  .story__artwork-canvas {
+    aspect-ratio: 4 / 5;
+  }
+
+  .story__content {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .story .story__image-col,
+  .js .story .story__content {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

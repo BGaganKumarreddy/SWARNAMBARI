@@ -1,0 +1,41 @@
+/* ============================================================
+   Cart Badge (Header Shopping Bag)
+   ============================================================ */
+
+.cart-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--color-text);
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+.cart-badge:hover {
+  color: var(--color-wine);
+}
+
+.cart-badge__icon {
+  width: 21px;
+  height: 21px;
+}
+
+.cart-badge__count {
+  position: absolute;
+  top: 5px;
+  right: 4px;
+  min-width: 1.125rem;
+  height: 1.125rem;
+  padding-inline: 0.25rem;
+  border-radius: 999px;
+  background-color: var(--color-wine);
+  color: var(--color-ivory);
+  font-family: var(--font-body);
+  font-size: 0.625rem;
+  font-weight: 500;
+  line-height: 1.125rem;
+  text-align: center;
+  pointer-events: none;
+}

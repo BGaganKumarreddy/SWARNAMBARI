@@ -1,0 +1,118 @@
+/* ============================================================
+   WhatsApp Assistance — Personal Shopping Concierge
+   ============================================================ */
+
+.wa-assist {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin-top: var(--space-xs);
+}
+
+.wa-assist__card {
+  padding: var(--space-md);
+  background-color: var(--color-surface-tinted);
+  border-left: 2px solid var(--color-hairline-brass);
+}
+
+.wa-assist__eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-wine);
+  margin-bottom: 0.3rem;
+}
+
+.wa-assist__title {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--color-ink);
+  margin-bottom: 0.35rem;
+}
+
+.wa-assist__copy {
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-sm);
+}
+
+.wa-assist__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.75rem 1.25rem;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-cta);
+  text-transform: uppercase;
+  transition:
+    background-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial),
+    transform var(--duration-press) var(--ease-out);
+}
+
+.wa-assist__btn:not(:disabled):active {
+  transform: scale(0.985);
+}
+
+.wa-assist__btn--primary {
+  background-color: var(--color-ink);
+  color: var(--color-ivory);
+}
+
+.wa-assist__btn--primary:not(:disabled):hover {
+  background-color: var(--color-wine);
+}
+
+.wa-assist__btn--primary:focus-visible {
+  outline-color: var(--color-ink);
+}
+
+.wa-assist__btn--secondary {
+  justify-content: flex-start;
+  width: auto;
+  padding: 0.5rem 0;
+  background-color: transparent;
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-hairline-brass);
+  text-underline-offset: 4px;
+}
+
+.wa-assist__btn--secondary:not(:disabled):hover {
+  color: var(--color-wine);
+  text-decoration-color: var(--color-wine);
+}
+
+.wa-assist__btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.wa-assist__process {
+  margin-top: 0.625rem;
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+
+.wa-assist__general {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
+.wa-assist__unconfigured {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}

@@ -1,0 +1,101 @@
+/* ============================================================
+   Cart Summary — Tonal Atelier Ledger
+   ============================================================ */
+
+.cart-summary {
+  padding: var(--space-lg);
+  background-color: var(--color-surface-tinted);
+  border-top: 2px solid var(--color-hairline-brass);
+}
+
+.cart-summary__title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: var(--color-ink);
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.cart-summary__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-bottom: var(--space-md);
+}
+
+.cart-summary__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-sm);
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.cart-summary__row dd {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink);
+}
+
+.cart-summary__row--subtotal {
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-hairline);
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.cart-summary__row--total {
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-hairline);
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.cart-summary__muted {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary) !important;
+}
+
+.cart-summary__warning {
+  margin-bottom: var(--space-md);
+  padding: 0.65rem 0.875rem;
+  border-left: 2px solid var(--color-wine);
+  background-color: var(--color-bg);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--color-wine);
+}
+
+.cart-summary__checkout {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.875rem 1.25rem;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-cta);
+  text-transform: uppercase;
+  background-color: var(--color-sand);
+  color: var(--color-text-secondary);
+  cursor: not-allowed;
+}
+
+.cart-summary__note {
+  margin-top: var(--space-xs);
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 768px) {
+  .cart-summary {
+    padding: var(--space-md);
+  }
+}

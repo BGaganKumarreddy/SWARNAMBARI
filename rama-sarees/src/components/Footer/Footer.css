@@ -1,0 +1,141 @@
+/* ============================================================
+   Footer — Warm Ivory Editorial Brand Signature & Navigation
+   ============================================================ */
+
+.footer {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  border-top: 1px solid var(--color-hairline);
+  padding-block: var(--space-2xl) 0;
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr;
+  align-items: start;
+  gap: var(--space-xl);
+  padding-bottom: var(--space-xl);
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+/* ── Brand column ───────────────────────────────────────────── */
+
+.footer__brand-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.footer__logo {
+  display: block;
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+}
+
+.footer__contact {
+  font-style: normal;
+  font-size: 0.875rem;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+}
+
+.footer__contact-link {
+  display: inline-block;
+  padding-block: 0.15rem;
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-hairline-brass);
+  text-underline-offset: 4px;
+  transition: color var(--duration-fast) var(--ease-editorial),
+    text-decoration-color var(--duration-fast) var(--ease-editorial);
+}
+
+.footer__contact-link:hover {
+  color: var(--color-wine);
+  text-decoration-color: var(--color-wine);
+}
+
+/* ── Link columns ───────────────────────────────────────────── */
+
+.footer__nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.footer__col-title {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-wine);
+  margin-bottom: var(--space-sm);
+}
+
+.footer__link {
+  display: inline-block;
+  font-size: 0.875rem;
+  color: var(--color-ink);
+  padding-block: 0.3rem;
+  transition: color var(--duration-fast) var(--ease-editorial);
+}
+
+.footer__link:hover {
+  color: var(--color-wine);
+}
+
+.footer a:focus-visible {
+  outline: 2px solid var(--color-wine);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ── Bottom bar ─────────────────────────────────────────────── */
+
+.footer__bottom {
+  padding-block: var(--space-md);
+}
+
+.footer__copy {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+/* ── Responsive ─────────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .footer {
+    padding-block: var(--space-xl) 0;
+  }
+
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    padding-bottom: var(--space-lg);
+  }
+
+  .footer__logo {
+    width: 160px;
+  }
+
+  .footer__nav {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-md);
+  }
+
+  .footer__link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer__nav {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+}

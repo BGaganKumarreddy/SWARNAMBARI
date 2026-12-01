@@ -1,0 +1,240 @@
+/* ==========================================================================
+   Collections Showcase — Asymmetric Editorial Grid
+   ========================================================================== */
+
+.collections {
+  background-color: var(--color-surface-tinted);
+  padding-block: var(--space-2xl);
+  scroll-margin-top: 4.5rem;
+}
+
+.collections__header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  margin-bottom: var(--space-xl);
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.collections__eyebrow {
+  margin-bottom: 0.45rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-wine);
+}
+
+.collections__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.2vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.12;
+  color: var(--color-ink);
+}
+
+.collections__intro {
+  max-width: 28rem;
+  justify-self: end;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+/* Asymmetric Desktop Grid
+   -------------------------------------------------------------------------- */
+.collections__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.1fr 1fr;
+  align-items: start;
+  gap: clamp(1.25rem, 2.4vw, 2rem);
+}
+
+.collections__card {
+  display: block;
+  min-width: 0;
+  color: inherit;
+}
+
+.collections__card:nth-child(even) {
+  margin-top: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.collections__card-image {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  background-color: var(--color-sand);
+  overflow: hidden;
+  transition: transform var(--duration-hover) var(--ease-editorial);
+}
+
+.collections__card:nth-child(even) .collections__card-image {
+  aspect-ratio: 3 / 4;
+}
+
+.collections__card-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-hover) var(--ease-editorial);
+}
+
+.collections__card-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--color-hairline-brass);
+  opacity: 0;
+  transition: opacity var(--duration-medium) var(--ease-editorial);
+  pointer-events: none;
+}
+
+.collections__card-body {
+  padding-top: var(--space-sm);
+}
+
+.collections__card-title {
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--color-ink);
+  margin-bottom: 0.25rem;
+  transition: color var(--duration-medium) var(--ease-editorial);
+}
+
+.collections__card-subtitle {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+.collections__card-action {
+  position: relative;
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding-bottom: 2px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-cta);
+  text-transform: uppercase;
+  color: var(--color-wine);
+}
+
+.collections__card-action::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: var(--color-wine);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--duration-medium) var(--ease-editorial);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .collections__card:hover .collections__card-image {
+    transform: translateY(-2px);
+  }
+
+  .collections__card:hover .collections__card-img {
+    transform: scale(1.05);
+  }
+
+  .collections__card:hover .collections__card-image::after {
+    opacity: 1;
+  }
+
+  .collections__card:hover .collections__card-title {
+    color: var(--color-wine);
+  }
+
+  .collections__card:hover .collections__card-action::after {
+    transform: scaleX(1);
+  }
+}
+
+.collections__card:focus-visible .collections__card-action::after {
+  transform: scaleX(1);
+}
+
+/* Scroll Reveal
+   -------------------------------------------------------------------------- */
+.js .collections__grid .collections__card {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--duration-reveal) var(--ease-editorial),
+    transform var(--duration-reveal) var(--ease-editorial);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js .collections__grid.is-revealed .collections__card {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Tablet & Mobile (2 Columns on Mobile)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .collections__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-lg) var(--space-md);
+  }
+
+  .collections__card:nth-child(even) {
+    margin-top: 0;
+  }
+
+  .collections__card:nth-child(even) .collections__card-image {
+    aspect-ratio: 4 / 5;
+  }
+}
+
+@media (max-width: 768px) {
+  .collections {
+    padding-block: var(--space-xl);
+  }
+
+  .collections__header {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-md);
+  }
+
+  .collections__intro {
+    justify-self: start;
+  }
+
+  .collections__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md) var(--space-sm);
+  }
+
+  .collections__card-title {
+    font-size: 1.05rem;
+  }
+
+  .collections__card-subtitle {
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .collections__grid .collections__card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .collections__card:hover .collections__card-image,
+  .collections__card:hover .collections__card-img {
+    transform: none;
+  }
+}

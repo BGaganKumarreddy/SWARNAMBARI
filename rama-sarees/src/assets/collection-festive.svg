@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" fill="none">
+  <defs>
+    <linearGradient id="festive-bg" x1="40" y1="0" x2="360" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#713C43" />
+      <stop offset="55%" stop-color="#5D2F35" />
+      <stop offset="100%" stop-color="#482328" />
+    </linearGradient>
+    <linearGradient id="festive-sand-arch" x1="200" y1="90" x2="200" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F0" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#EAE5DC" stop-opacity="0.88" />
+    </linearGradient>
+    <pattern id="festive-butti" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M16 10 L21 16 L16 22 L11 16 Z" stroke="#B69B76" stroke-opacity="0.28" stroke-width="0.8" fill="none" />
+      <circle cx="16" cy="16" r="1.2" fill="#B69B76" fill-opacity="0.34" />
+    </pattern>
+    <clipPath id="festive-clip">
+      <rect width="400" height="500" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#festive-clip)">
+    <!-- Deep celebratory Muted Wine field -->
+    <rect width="400" height="500" fill="url(#festive-bg)" />
+    <rect width="400" height="500" fill="url(#festive-butti)" opacity="0.65" />
+
+    <!-- Sculptural Warm Ivory & Soft Sand asymmetric arch fold -->
+    <path
+      d="M58 500 L58 245 C58 148 122 86 205 86 C295 86 350 155 350 265 L350 500 Z"
+      fill="url(#festive-sand-arch)"
+    />
+
+    <!-- Diagonal pleated Muted Wine shadow veil across lower half -->
+    <path
+      d="M-10 342 C105 310 198 345 278 418 C326 462 360 486 410 505 L-10 505 Z"
+      fill="#713C43"
+      opacity="0.88"
+    />
+
+    <!-- Warm Soft Sand secondary crest -->
+    <path
+      d="M148 500 C186 410 258 344 370 326 L410 326 L410 500 Z"
+      fill="#EAE5DC"
+      opacity="0.94"
+    />
+
+    <!-- Concentric Brass zari arch lines -->
+    <path
+      d="M78 465 L78 245 C78 164 134 108 205 108 C278 108 330 166 330 265 L330 465"
+      stroke="#B69B76"
+      stroke-width="1.35"
+    />
+    <path
+      d="M90 465 L90 247 C90 172 140 120 205 120 C270 120 318 172 318 265 L318 465"
+      stroke="#B69B76"
+      stroke-opacity="0.5"
+      stroke-width="0.85"
+      stroke-dasharray="3 4"
+    />
+
+    <!-- Center celebratory lotus/geometric star motif -->
+    <g transform="translate(205 224)" stroke="#713C43" stroke-width="1">
+      <path d="M0 -24 L14 0 L0 24 L-14 0 Z" stroke="#B69B76" stroke-width="1.2" />
+      <path d="M-24 0 L0 -14 L24 0 L0 14 Z" stroke-opacity="0.55" />
+      <circle cx="0" cy="0" r="3" fill="#713C43" />
+    </g>
+
+    <rect x="20" y="20" width="360" height="460" stroke="#F7F5F0" stroke-opacity="0.16" stroke-width="1" />
+  </g>
+</svg>

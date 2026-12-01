@@ -1,0 +1,128 @@
+/* ============================================================
+   Product Card — Editorial Borderless Saree Card
+   ============================================================ */
+
+.product-card {
+  display: block;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ── Media (image / placeholder) ────────────────────────────── */
+
+.product-card__media {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: var(--color-sand);
+  transition: transform var(--duration-hover) var(--ease-editorial);
+}
+
+.product-section--alt .product-card__media {
+  background-color: var(--color-border);
+}
+
+.product-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--duration-hover) var(--ease-editorial);
+}
+
+.product-card__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-sm);
+  text-align: center;
+}
+
+.product-card__placeholder-label {
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+/* ── Info ───────────────────────────────────────────────────── */
+
+.product-card__info {
+  padding-block: 0.85rem var(--space-xs);
+}
+
+.product-card__category {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.25rem;
+  overflow-wrap: break-word;
+}
+
+.product-card__name {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.32;
+  color: var(--color-ink);
+  margin-bottom: 0.25rem;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  transition: color var(--duration-fast) var(--ease-editorial);
+}
+
+.product-card__price {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-secondary);
+}
+
+/* ── Pointer-capable Hover & Reduced Motion ─────────────────── */
+
+@media (hover: hover) and (pointer: fine) {
+  a.product-card:hover .product-card__media {
+    transform: translateY(-2px);
+  }
+
+  a.product-card:hover .product-card__image {
+    transform: scale(1.05);
+  }
+
+  a.product-card:hover .product-card__name {
+    color: var(--color-wine);
+  }
+}
+
+a.product-card:focus-visible .product-card__name {
+  color: var(--color-wine);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.product-card:hover .product-card__media,
+  a.product-card:hover .product-card__image {
+    transform: none;
+  }
+}
+
+/* ── Responsive ─────────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .product-card__info {
+    padding-block: 0.65rem var(--space-xs);
+  }
+
+  .product-card__name {
+    font-size: 0.9375rem;
+  }
+
+  .product-card__price {
+    font-size: 0.8125rem;
+  }
+}

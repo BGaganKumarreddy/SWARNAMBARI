@@ -1,0 +1,158 @@
+/* ==========================================================================
+   Product Section — Editorial Showcase Bands
+   ========================================================================== */
+
+.product-section {
+  background-color: var(--color-bg);
+  padding-block: var(--space-2xl);
+  scroll-margin-top: 4.5rem;
+}
+
+.product-section--alt {
+  background-color: var(--color-sand);
+}
+
+.product-section__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  padding-bottom: var(--space-md);
+  margin-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.product-section__heading-group {
+  max-width: 34rem;
+}
+
+.product-section__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.14;
+  color: var(--color-ink);
+}
+
+.product-section__intro {
+  margin-top: 0.45rem;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+.product-section__count {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+/* Empty State Overrides (removes generic centered box repetition)
+   -------------------------------------------------------------------------- */
+.product-section--empty {
+  padding-block: var(--space-xl);
+}
+
+.product-section--empty .product-grid__empty {
+  text-align: left;
+  max-width: none;
+  margin-inline: 0;
+  border-top: 0;
+  border-bottom: 0;
+  padding: 0.25rem 0 0.25rem var(--space-md);
+  border-left: 2px solid var(--color-hairline-brass);
+}
+
+.product-section--empty .product-grid__empty-text {
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+/* Variant Alt + Empty: Asymmetric 2-Column Editorial Band
+   -------------------------------------------------------------------------- */
+.product-section--alt.product-section--empty .product-section__inner {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+}
+
+.product-section--alt.product-section--empty .product-section__header {
+  border-bottom: 0;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.product-section--alt.product-section--empty .product-grid__empty {
+  padding: var(--space-md) var(--space-lg);
+  background-color: var(--color-bg);
+  border-left: 2px solid var(--color-wine);
+}
+
+/* Default + Empty: Open Editorial Strip below Split Header
+   -------------------------------------------------------------------------- */
+.product-section:not(.product-section--alt).product-section--empty .product-section__header {
+  margin-bottom: var(--space-md);
+}
+
+.product-section:not(.product-section--alt).product-section--empty .product-grid__empty {
+  max-width: 38rem;
+  padding: var(--space-xs) 0 var(--space-xs) var(--space-md);
+}
+
+/* Scroll Reveal
+   -------------------------------------------------------------------------- */
+.js .product-section .product-section__inner {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--duration-reveal) var(--ease-editorial),
+    transform var(--duration-reveal) var(--ease-editorial);
+}
+
+.js .product-section.is-revealed .product-section__inner {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive
+   -------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .product-section--alt.product-section--empty .product-section__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+}
+
+@media (max-width: 768px) {
+  .product-section {
+    padding-block: var(--space-xl);
+  }
+
+  .product-section--empty {
+    padding-block: var(--space-lg);
+  }
+
+  .product-section__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-xs);
+    padding-bottom: var(--space-sm);
+    margin-bottom: var(--space-md);
+  }
+
+  .product-section--alt.product-section--empty .product-grid__empty {
+    padding: var(--space-sm) var(--space-md);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .product-section .product-section__inner {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

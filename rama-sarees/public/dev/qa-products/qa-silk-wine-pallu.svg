@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <defs>
+    <linearGradient id="pallu-bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#6B343C" />
+      <stop offset="50%" stop-color="#53232A" />
+      <stop offset="100%" stop-color="#3E181E" />
+    </linearGradient>
+    <linearGradient id="pallu-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B69B76" />
+      <stop offset="50%" stop-color="#E2CAA0" />
+      <stop offset="100%" stop-color="#A88A60" />
+    </linearGradient>
+    <pattern id="pallu-motif" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M18 5 L30 18 L18 31 L6 18 Z" fill="none" stroke="#DFC69A" stroke-width="1.1" stroke-opacity="0.78" />
+      <path d="M18 11 L24 18 L18 25 L12 18 Z" fill="#C9AE7E" fill-opacity="0.32" />
+      <circle cx="18" cy="18" r="2.2" fill="#E2CAA0" fill-opacity="0.85" />
+    </pattern>
+  </defs>
+
+  <rect width="300" height="400" fill="url(#pallu-bg)" />
+
+  <!-- Top & bottom woven pallu bands -->
+  <rect x="0" y="34" width="300" height="8" fill="url(#pallu-gold)" fill-opacity="0.9" />
+  <rect x="0" y="48" width="300" height="2" fill="#DFC69A" fill-opacity="0.65" />
+
+  <!-- Central ornate pallu weave -->
+  <rect x="24" y="64" width="252" height="216" fill="#461B21" fill-opacity="0.65" />
+  <rect x="24" y="64" width="252" height="216" fill="url(#pallu-motif)" />
+  <rect x="24" y="64" width="252" height="216" fill="none" stroke="url(#pallu-gold)" stroke-width="2" />
+
+  <!-- Horizontal zari dividers -->
+  <rect x="0" y="294" width="300" height="3" fill="url(#pallu-gold)" fill-opacity="0.85" />
+  <rect x="0" y="303" width="300" height="10" fill="url(#pallu-gold)" fill-opacity="0.95" />
+
+  <!-- Pallu tassel (kuchulu) strokes -->
+  <g stroke="#DFC69A" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.8">
+    <line x1="20" y1="313" x2="20" y2="368" />
+    <line x1="40" y1="313" x2="40" y2="374" />
+    <line x1="60" y1="313" x2="60" y2="366" />
+    <line x1="80" y1="313" x2="80" y2="372" />
+    <line x1="100" y1="313" x2="100" y2="368" />
+    <line x1="120" y1="313" x2="120" y2="374" />
+    <line x1="140" y1="313" x2="140" y2="366" />
+    <line x1="160" y1="313" x2="160" y2="372" />
+    <line x1="180" y1="313" x2="180" y2="368" />
+    <line x1="200" y1="313" x2="200" y2="374" />
+    <line x1="220" y1="313" x2="220" y2="366" />
+    <line x1="240" y1="313" x2="240" y2="372" />
+    <line x1="260" y1="313" x2="260" y2="368" />
+    <line x1="280" y1="313" x2="280" y2="374" />
+  </g>
+</svg>

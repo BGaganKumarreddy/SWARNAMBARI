@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 625" width="500" height="625" fill="none">
+  <defs>
+    <linearGradient id="story-bg" x1="0" y1="0" x2="500" y2="625" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F0" />
+      <stop offset="100%" stop-color="#EDE8DF" />
+    </linearGradient>
+    <linearGradient id="story-wine-pillar" x1="120" y1="60" x2="380" y2="590" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#834A52" />
+      <stop offset="52%" stop-color="#713C43" />
+      <stop offset="100%" stop-color="#562A30" />
+    </linearGradient>
+    <linearGradient id="story-ivory-drape" x1="60" y1="160" x2="430" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F0" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#EAE5DC" stop-opacity="0.9" />
+    </linearGradient>
+    <pattern id="story-weave" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 3 H12 M0 9 H12" stroke="#292724" stroke-opacity="0.028" stroke-width="0.6" />
+      <path d="M3 0 V12 M9 0 V12" stroke="#292724" stroke-opacity="0.022" stroke-width="0.6" />
+    </pattern>
+    <clipPath id="story-clip">
+      <rect width="500" height="625" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#story-clip)">
+    <rect width="500" height="625" fill="url(#story-bg)" />
+
+    <!-- Soft warm sand organic arc backing -->
+    <path
+      d="M0 168 C145 110 290 132 415 210 C455 235 482 260 500 282 L500 625 L0 625 Z"
+      fill="#EAE5DC"
+    />
+
+    <!-- Graceful vertical-flow Muted Wine textile fold -->
+    <path
+      d="M250 -15
+         C182 108 164 218 205 344
+         C238 446 274 532 292 640
+         L436 640
+         C426 512 390 412 344 304
+         C298 196 312 88 386 -15 Z"
+      fill="url(#story-wine-pillar)"
+    />
+
+    <!-- Soft Ivory sweeping foreground veil -->
+    <path
+      d="M-15 398
+         C98 378 194 316 268 232
+         C332 160 412 128 515 152
+         L515 348
+         C416 322 332 356 254 432
+         C176 508 92 558 -15 572 Z"
+      fill="url(#story-ivory-drape)"
+    />
+
+    <!-- Handloom weave texture -->
+    <rect width="500" height="625" fill="url(#story-weave)" />
+
+    <!-- Delicate Antique Brass threads echoing warp & drape -->
+    <path
+      d="M276 28
+         C215 140 200 242 238 358
+         C268 450 298 528 314 596"
+      stroke="#B69B76"
+      stroke-width="1.4"
+      stroke-linecap="round"
+    />
+    <path
+      d="M52 416
+         C154 392 238 332 308 252
+         C366 186 426 160 472 174"
+      stroke="#B69B76"
+      stroke-width="1.2"
+      stroke-linecap="round"
+    />
+    <path
+      d="M64 432
+         C166 408 248 348 318 268
+         C374 204 430 178 472 190"
+      stroke="#713C43"
+      stroke-opacity="0.38"
+      stroke-width="0.9"
+      stroke-linecap="round"
+    />
+
+    <!-- Restrained geometric stitch markers -->
+    <g stroke="#B69B76" stroke-width="1">
+      <line x1="60" y1="84" x2="112" y2="84" />
+      <circle cx="122" cy="84" r="2" fill="#713C43" fill-opacity="0.65" />
+      <path d="M406 520 L414 528 L406 536 L398 528 Z" fill="#B69B76" fill-opacity="0.22" />
+    </g>
+
+    <rect x="24" y="24" width="452" height="577" stroke="#292724" stroke-opacity="0.08" stroke-width="1" />
+  </g>
+</svg>

@@ -1,0 +1,165 @@
+/* ============================================================
+   Rama Sarees — Design Tokens & Global Styles
+   ============================================================ */
+
+:root {
+  /* ── Colour palette ───────────────────────────────────────── */
+  --color-ivory: #F7F5F0;
+  --color-ink: #292724;
+  --color-sand: #EAE5DC;
+  --color-wine: #713C43;
+  --color-brass: #B69B76;
+  --color-stone: #77736C;
+
+  /* ── Semantic aliases ─────────────────────────────────────── */
+  --color-bg: var(--color-ivory);
+  --color-bg-alt: var(--color-sand);
+  --color-surface-tinted: rgba(234, 229, 220, 0.55);
+  --color-text: var(--color-ink);
+  --color-text-secondary: #5C5852;
+  --color-accent: var(--color-wine);
+  --color-accent-warm: var(--color-brass);
+  --color-border: #D9D4CB;
+  --color-hairline: rgba(41, 39, 36, 0.12);
+  --color-hairline-brass: rgba(182, 155, 118, 0.45);
+  --color-overlay: rgba(41, 39, 36, 0.52);
+
+  /* ── Typography ───────────────────────────────────────────── */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --tracking-eyebrow: 0.14em;
+  --tracking-cta: 0.08em;
+
+  /* ── Spacing scale ────────────────────────────────────────── */
+  --space-xs: 0.5rem;   /*  8px */
+  --space-sm: 1rem;     /* 16px */
+  --space-md: 1.5rem;   /* 24px */
+  --space-lg: 2.5rem;   /* 40px */
+  --space-xl: 4rem;     /* 64px */
+  --space-2xl: 6rem;    /* 96px */
+
+  /* ── Layout ───────────────────────────────────────────────── */
+  --max-width: 1280px;
+  --content-padding: clamp(1.25rem, 4vw, 3rem);
+
+  /* ── Transitions ──────────────────────────────────────────── */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-press: 120ms;
+  --duration-fast: 200ms;
+  --duration-dialog: 280ms;
+  --duration-normal: 360ms;
+  --duration-medium: 480ms;
+  --duration-hover: 520ms;
+  --duration-reveal: 600ms;
+  --duration-hero: 700ms;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Reset ──────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  overflow-x: hidden;
+}
+
+img,
+picture,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--color-text);
+}
+
+/* ── Utility: Container ─────────────────────────────────────── */
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: var(--content-padding);
+}
+
+/* ── Utility: Visually Hidden ───────────────────────────────── */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Reduced-motion ─────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  a:active,
+  button:active {
+    transform: none !important;
+  }
+}
+
+/* ── Focus ──────────────────────────────────────────────────── */
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+

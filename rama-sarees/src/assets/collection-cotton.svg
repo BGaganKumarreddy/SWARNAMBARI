@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480" fill="none">
+  <defs>
+    <linearGradient id="cotton-bg" x1="0" y1="0" x2="0" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F5F0" />
+      <stop offset="100%" stop-color="#EDE8DF" />
+    </linearGradient>
+    <pattern id="cotton-slub" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 4 H14 M0 11 H14" stroke="#292724" stroke-opacity="0.035" stroke-width="0.7" />
+      <path d="M5 0 V14 M12 0 V14" stroke="#292724" stroke-opacity="0.03" stroke-width="0.6" />
+    </pattern>
+    <clipPath id="cotton-clip">
+      <rect width="360" height="480" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cotton-clip)">
+    <rect width="360" height="480" fill="url(#cotton-bg)" />
+
+    <!-- Airy Soft Sand layered panels with structured loom balance -->
+    <path d="M0 190 C110 175 240 215 360 178 L360 480 L0 480 Z" fill="#EAE5DC" />
+    <path d="M0 295 C120 265 235 320 360 282 L360 480 L0 480 Z" fill="#E1D9CB" opacity="0.82" />
+
+    <!-- Crisp cotton border bands (tana-bana inspired stripes) -->
+    <g opacity="0.88">
+      <rect x="0" y="346" width="360" height="2" fill="#713C43" />
+      <rect x="0" y="353" width="360" height="0.9" fill="#B69B76" />
+      <rect x="0" y="362" width="360" height="5" fill="#713C43" fill-opacity="0.16" />
+      <rect x="0" y="372" width="360" height="1" fill="#713C43" fill-opacity="0.55" />
+    </g>
+
+    <!-- Vertical woven warp band on left margin -->
+    <g stroke="#B69B76" stroke-opacity="0.55">
+      <line x1="68" y1="24" x2="68" y2="456" stroke-width="1" />
+      <line x1="74" y1="24" x2="74" y2="456" stroke-width="0.75" stroke-dasharray="4 4" />
+      <line x1="82" y1="24" x2="82" y2="456" stroke-width="1" stroke="#713C43" stroke-opacity="0.45" />
+    </g>
+
+    <!-- Soft billowing cotton curve overlapping the warp lines -->
+    <path
+      d="M52 135 C140 92 225 130 302 222 C332 258 348 282 360 305 L360 155 C285 95 170 65 52 135 Z"
+      fill="#F7F5F0"
+      opacity="0.78"
+    />
+
+    <!-- Minimal handloom weave overlay -->
+    <rect width="360" height="480" fill="url(#cotton-slub)" />
+
+    <!-- Subtle geometric temple edge ticks above border band -->
+    <g stroke="#713C43" stroke-opacity="0.45" stroke-width="0.9">
+      <path d="M126 346 L132 336 L138 346" />
+      <path d="M150 346 L156 336 L162 346" />
+      <path d="M174 346 L180 336 L186 346" />
+      <path d="M198 346 L204 336 L210 346" />
+      <path d="M222 346 L228 336 L234 346" />
+    </g>
+
+    <rect x="18" y="18" width="324" height="444" stroke="#292724" stroke-opacity="0.08" stroke-width="1" />
+  </g>
+</svg>

@@ -1,0 +1,250 @@
+/* ============================================================
+   Remove Cart Item Dialog (Desktop Modal / Mobile Bottom Sheet)
+   ============================================================ */
+
+.remove-dialog {
+  border: none;
+  border-radius: 4px;
+  padding: 0;
+  margin: auto;
+  width: min(28rem, calc(100vw - 2rem));
+  max-width: calc(100vw - 2rem);
+  max-height: 90dvh;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  box-shadow: 0 24px 56px rgba(41, 39, 36, 0.22);
+  opacity: 0;
+  transform: translateY(8px) scale(0.98);
+  transition:
+    opacity var(--duration-dialog) var(--ease-editorial),
+    transform var(--duration-dialog) var(--ease-editorial),
+    overlay var(--duration-dialog) allow-discrete,
+    display var(--duration-dialog) allow-discrete;
+}
+
+.remove-dialog[open] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+@starting-style {
+  .remove-dialog[open] {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+
+.remove-dialog::backdrop {
+  background-color: rgba(41, 39, 36, 0);
+  backdrop-filter: blur(3px);
+  transition:
+    background-color var(--duration-dialog) var(--ease-editorial),
+    overlay var(--duration-dialog) allow-discrete,
+    display var(--duration-dialog) allow-discrete;
+}
+
+.remove-dialog[open]::backdrop {
+  background-color: var(--color-overlay);
+}
+
+@starting-style {
+  .remove-dialog[open]::backdrop {
+    background-color: rgba(41, 39, 36, 0);
+  }
+}
+
+.remove-dialog__panel {
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.remove-dialog__handle {
+  display: none;
+}
+
+.remove-dialog__title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.24;
+  color: var(--color-ink);
+}
+
+/* ── Item Preview ───────────────────────────────────────────── */
+
+.remove-dialog__item {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: var(--space-sm);
+  align-items: center;
+  padding: var(--space-sm);
+  background-color: var(--color-surface-tinted);
+}
+
+.remove-dialog__media {
+  aspect-ratio: 3 / 4;
+  background-color: var(--color-sand);
+  overflow: hidden;
+}
+
+.remove-dialog__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.remove-dialog__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  text-align: center;
+}
+
+.remove-dialog__placeholder-label {
+  font-size: 0.5625rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.remove-dialog__details {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.remove-dialog__eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-wine);
+}
+
+.remove-dialog__name {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--color-ink);
+  overflow-wrap: break-word;
+}
+
+.remove-dialog__meta {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+/* ── Actions ────────────────────────────────────────────────── */
+
+.remove-dialog__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-xs);
+}
+
+.remove-dialog__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: var(--tracking-cta);
+  text-transform: uppercase;
+  text-align: center;
+  transition:
+    background-color var(--duration-fast) var(--ease-editorial),
+    color var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-fast) var(--ease-editorial),
+    transform var(--duration-press) var(--ease-out);
+}
+
+.remove-dialog__btn:active {
+  transform: scale(0.985);
+}
+
+.remove-dialog__btn--keep {
+  background-color: var(--color-wine);
+  color: var(--color-ivory);
+}
+
+.remove-dialog__btn--keep:hover {
+  background-color: var(--color-ink);
+}
+
+.remove-dialog__btn--keep:focus-visible {
+  outline-color: var(--color-ink);
+}
+
+.remove-dialog__btn--remove {
+  border: 1px solid var(--color-hairline);
+  background-color: transparent;
+  color: var(--color-wine);
+}
+
+.remove-dialog__btn--remove:hover {
+  border-color: var(--color-wine);
+  background-color: rgba(113, 60, 67, 0.06);
+}
+
+/* ── Mobile Bottom Sheet ────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .remove-dialog {
+    margin: auto 0 0 0;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 16px 16px 0 0;
+    transform: translateY(100%);
+  }
+
+  .remove-dialog[open] {
+    transform: translateY(0);
+  }
+
+  @starting-style {
+    .remove-dialog[open] {
+      opacity: 0;
+      transform: translateY(100%);
+    }
+  }
+
+  .remove-dialog__panel {
+    padding: 0.75rem var(--content-padding) calc(var(--space-md) + env(safe-area-inset-bottom, 0px));
+  }
+
+  .remove-dialog__handle {
+    display: block;
+    width: 2.5rem;
+    height: 3px;
+    margin-inline: auto;
+    border-radius: 999px;
+    background-color: var(--color-border);
+  }
+}
+
+@media (max-width: 360px) {
+  .remove-dialog__actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .remove-dialog,
+  .remove-dialog::backdrop {
+    transition: none;
+    transform: none;
+  }
+}
