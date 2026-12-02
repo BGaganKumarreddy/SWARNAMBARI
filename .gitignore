@@ -7,10 +7,19 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+dist-ssr/
+
+# Environment & Local Files
+.env
+.env.*
+!.env.example
 *.local
+
+# Supabase Local Temp
+supabase/.temp/
 
 # Editor directories and files
 .vscode/*
